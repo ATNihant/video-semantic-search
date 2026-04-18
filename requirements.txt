@@ -1,0 +1,21 @@
+# torch & CLIP
+torch==2.6.0+cu121
+torchvision==0.21.0+cu121
+# CLIP is installed directly from the OpenAI GitHub repo:
+#   pip install git+https://github.com/openai/CLIP.git
+
+# Vector store
+chromadb>=0.6.0
+
+# Image processing
+Pillow>=10.0.0
+
+# UI
+streamlit>=1.56.0
+
+# Utilities (usually pulled in transitively, listed for explicitness)
+numpy<3
+requests
+ftfy
+regex
+tqdm

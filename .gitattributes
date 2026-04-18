@@ -1,0 +1,15 @@
+# Normalize line endings to LF in the repo; Git will convert on checkout for Windows
+* text=auto eol=lf
+
+# Force binary files to stay as-is
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.mp4 binary
+*.mov binary
+*.mkv binary
+*.avi binary
+*.pt binary
+*.pth binary
+*.db binary

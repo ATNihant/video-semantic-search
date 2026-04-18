@@ -1,0 +1,3 @@
+Place your videos here (.mp4, .mov, .mkv, .avi).
+Run  python main.py index  or use the Upload tab in the UI.
+This file keeps the directory tracked by Git — the videos themselves are gitignored.
